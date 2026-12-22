@@ -1,6 +1,6 @@
 {
   "name": "breeze-plugin-baozifix",
-  "version": "0.1.3",
+  "version": "0.1.7",
   "type": "module",
   "packageManager": "pnpm@12.14.0",
   "files": [

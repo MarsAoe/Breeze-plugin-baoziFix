@@ -46,8 +46,9 @@ jobs:
           manifest_version="$(node -p "JSON.parse(require('fs').readFileSync('manifest.json', 'utf8')).version")"
           echo "Tag version:      ${tag_version}"
           echo "Manifest version: ${manifest_version}"
+          echo "Checked out commit: $(git rev-parse --short HEAD)"
           if [ "${tag_version}" != "${manifest_version}" ]; then
-            echo "::error::Tag '${GITHUB_REF_NAME}' does not match manifest.json version '${manifest_version}'. Bump buildPluginInfo().version in src/get-info.ts first, build, and tag the same version."
+            echo "::error::Tag '${GITHUB_REF_NAME}' is at commit $(git rev-parse --short HEAD), whose src/get-info.ts version is '${manifest_version}'. The tag was likely created on an older commit than your version bump; push the bump commit and move/recreate the tag (or bump the version again)."
             exit 1
           fi
 
