@@ -21,6 +21,7 @@ export function buildPluginInfo(): PluginInfoContract {
     describe:
       "包子漫画修复版：部分漫画章节缺失",
     version: "0.1.4",
+    "updateUrl": "https://api.github.com/repos/MarsAoe/Breeze-plugin-baoziFix/releases/latest",
     home: "https://cn.webmota.com/",
     npmName: "breeze-plugin-baozifix",
     haveHome: true,
