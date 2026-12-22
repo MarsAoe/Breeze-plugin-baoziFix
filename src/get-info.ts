@@ -17,10 +17,10 @@ export function buildPluginInfo(): PluginInfoContract {
   return {
     name: "包子漫画Fix",
     uuid: PLUGIN_ID,
-    iconUrl: "https://static-tw.baozimh.com/cover/default_cover.png",
+    iconUrl: "https://raw.githubusercontent.com/MarsAoe/Breeze-plugin-baoziFix/refs/heads/main/assets/baozimh.png",
     describe:
       "包子漫画修复版：部分漫画章节缺失",
-    version: "0.1.3",
+    version: "0.1.4",
     home: "https://cn.webmota.com/",
     npmName: "breeze-plugin-baozifix",
     haveHome: true,

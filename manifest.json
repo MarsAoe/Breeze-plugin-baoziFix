@@ -1,9 +1,9 @@
 {
   "name": "包子漫画Fix",
   "uuid": "23339534-8404-464e-ba32-56031415c03e",
-  "iconUrl": "https://static-tw.baozimh.com/cover/default_cover.png",
+  "iconUrl": "https://raw.githubusercontent.com/MarsAoe/Breeze-plugin-baoziFix/refs/heads/main/assets/baozimh.png",
   "describe": "包子漫画修复版：部分漫画章节缺失",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "home": "https://cn.webmota.com/",
   "npmName": "breeze-plugin-baozifix",
   "haveHome": true,
