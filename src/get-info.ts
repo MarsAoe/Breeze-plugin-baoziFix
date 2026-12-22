@@ -20,7 +20,7 @@ export function buildPluginInfo(): PluginInfoContract {
     iconUrl: "https://raw.githubusercontent.com/MarsAoe/Breeze-plugin-baoziFix/refs/heads/main/assets/baozimh.png",
     describe:
       "包子漫画修复版：部分漫画章节缺失",
-    version: "0.1.5",
+    version: "0.1.6",
     updateUrl: "https://api.github.com/repos/MarsAoe/Breeze-plugin-baoziFix/releases/latest",
     home: "https://cn.webmota.com/",
     npmName: "breeze-plugin-baozifix",
